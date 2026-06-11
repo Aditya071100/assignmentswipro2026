@@ -1,0 +1,62 @@
+[{
+  "_id": {
+    "$oid": "6a28fde19836b8490912b700"
+  },
+  "text": "React is a JavaScript library",
+  "author": "Aditya",
+  "questionId": "123",
+  "createdAt": {
+    "$date": "2026-06-10T06:02:09.086Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-10T06:02:09.086Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a290e3a9ab1c2ea3189ded3"
+  },
+  "text": "UI (User Interface) refers to the visual \"look and feel\" of a digital product. It includes elements like buttons, colors, fonts, and images. UX (User Experience) is the functional \"experience\". It determines how the product works and feels, mapping out the user journey to ensure it is intuitive and solves a problem",
+  "author": "Aditya",
+  "questionId": "6a28fa2f0ec637da16a9820d",
+  "createdAt": {
+    "$date": "2026-06-10T07:11:54.297Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-10T07:11:54.297Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a294b82538a116da11a7c8a"
+  },
+  "text": "Merge sort is a popular sorting algorithm known for its efficiency and stability. It follows the Divide and Conquer approach",
+  "author": "Aditya",
+  "questionId": "6a294b57538a116da11a7c87",
+  "approved": false,
+  "createdAt": {
+    "$date": "2026-06-10T11:33:22.616Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-10T11:33:22.616Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a2a39ae993f9d5a00837652"
+  },
+  "text": "To integrate MongoDB into your application, you must set up a cloud database on MongoDB Atlas, install the official database driver for your programming language, and secure your database connection string using environment variables.",
+  "author": "Aditya",
+  "questionId": "6a28fc2b57f53d614a2a1154",
+  "approved": false,
+  "createdAt": {
+    "$date": "2026-06-11T04:29:34.926Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-11T04:29:34.926Z"
+  },
+  "__v": 0
+}]

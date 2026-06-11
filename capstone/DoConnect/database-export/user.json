@@ -1,0 +1,18 @@
+[{
+  "_id": {
+    "$oid": "6a2803343b83870d8a0557fa"
+  },
+  "name": "Aditya",
+  "email": "adityasharan61@gmail.com",
+  "password": "$2b$10$EpOU5/XpfrzgyQ7Tn4JD0eUmLZDgB.nfcPkQ/hf3atCrhw7Hvb38O",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a28ee7137290e017ea952ee"
+  },
+  "name": "Rahul",
+  "email": "rahul@gmail.com",
+  "password": "$2b$10$pzY7vBSzVekYzLNo7hspl.31oIHinCZ0.gVwNZL.14Kx2sI/p0dGq",
+  "__v": 0
+}]
